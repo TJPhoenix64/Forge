@@ -1,5 +1,5 @@
 
-import Tag from './Tag'
+import Tag from './components/Tag'
 
 function App() {
 
