@@ -7,18 +7,32 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# React / Node
+node_modules/
+dist/
+dist-ssr/
 *.local
 
-# Editor directories and files
+# Spring Boot / Maven
+target/
+HELP.md
+.mvn/wrapper/maven-wrapper.jar
+
+# VS Code
 .vscode/*
 !.vscode/extensions.json
-.idea
+
+# IntelliJ (optional, if someone else uses it)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS files
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+Thumbs.db
+
+
+.env
+.env.*
+!.env.example
